@@ -31,6 +31,7 @@ More in [Installation](Installation).
 | [Troubleshooting](Troubleshooting) | Common problems and logs |
 | [FAQ](FAQ) | Short answers |
 | [Building from source](Building-from-source) | Build, test, architecture |
+| [Feature requests and contributing](Feature-requests-and-contributing) | How to ask, supporters first, PR rules |
 
 Plugin authors: see the [NtfyBar Plugins wiki](https://github.com/roypadina/NtfyBar-Plugins/wiki).
 

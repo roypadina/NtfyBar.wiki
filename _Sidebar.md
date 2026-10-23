@@ -11,6 +11,7 @@
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 - [Building from source](Building-from-source)
+- [Feature requests and contributing](Feature-requests-and-contributing)
 - [Releases](https://github.com/roypadina/NtfyBar/releases)
 
 ---
