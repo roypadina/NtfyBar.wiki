@@ -14,7 +14,13 @@ See [Permissions](Permissions) and [Plugin API](Plugin-API).
 
 ## Where plugins come from
 
-- **Bundled.** Two ship with NtfyBar, off until you enable them: **ACK Button** (a popup that replies "ACK" to the sender's topic) and **JSON Fields** (match and display JSON messages).
+- **Bundled.** These ship with NtfyBar, off until you enable them (then add them to a rule):
+  - **Alert Card** — big card with **Acknowledge** and **Snooze N min** (the ntfy server re-sends it later), optional auto-dismiss, position and "over full-screen apps" choice, "3rd time today" badge. Urgent alerts always stay.
+  - **Repeat & Burst** — conditions "not seen recently" (only the first of a flapping series) and "burst" (≥ N messages in M minutes).
+  - **Extract** — copy what a regex matched (login code, IP) or open it in a link template (PR number → its page).
+  - **JSON Fields** — match a JSON field's value or a change since the previous message; show JSON as a table.
+  - **ACK Button** — a popup whose ACK button replies to the sender's topic.
+- **Marketplace examples** (install from Available): **Time Window** (only between two times on chosen days) and **Reply Buttons** (up to three buttons that each send a reply).
 - **The marketplace.** [NtfyBar-Plugins](https://github.com/roypadina/NtfyBar-Plugins) is the default. You can add other marketplaces (https URL) under **Settings › Plugins › Sources**.
 - **A local folder.** Add one under **Sources › Add Folder…**. Good for writing your own.
 

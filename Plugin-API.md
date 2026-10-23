@@ -31,7 +31,7 @@ A method exists only while its permission is granted. Check before you call.
 |---|---|---|
 | `ntfy.history({topicId?, before?, after?, limit?})` | `history.read` | newest first, default 50, max 200; another topic also needs `topics.read` |
 | `ntfy.topics()` | `topics.read` | `[{id, label}]` |
-| `ntfy.publish({topicId, message, title?, priority?, tags?, click?})` | `publish` | 10 per minute per plugin, quiet hours cap priority |
+| `ntfy.publish({topicId, message, title?, priority?, tags?, click?, delay?})` | `publish` | 10 per minute per plugin, quiet hours cap priority; `delay` 10 s – 3 days schedules it (1.1+) |
 | `ntfy.copy(text)` | `clipboard.write` | up to 1 MB |
 | `ntfy.openURL(url)` | `openURL` | http/https only |
 | `ntfy.storage.get/set/remove(key)` | `storage` | 1 MB per plugin |
