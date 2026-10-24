@@ -7,6 +7,7 @@ Per topic, pick any combination:
 - macOS notification
 - NtfyBar popup (see [The Popup](The-Popup))
 - copy the message to the clipboard
+- download the message's attachment to `~/Downloads/NtfyBar`, and optionally copy that file to the clipboard (text first, the file a second later; files over 100 MB are skipped)
 - run your own shell command
 
 Other topic options: label, server, popup settings, process missed messages, history retention.

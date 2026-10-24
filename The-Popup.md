@@ -8,7 +8,7 @@ A popup is a floating panel that does not steal focus from the app you are typin
 - the priority as a colour, an icon and a word
 - the title and the message (markdown is rendered; long text is cut with **Show more**)
 - the message's tags (as emoji in the title)
-- an attachment line (name and size; NtfyBar never downloads it)
+- an attachment line (name and size)
 - buttons
 
 ## Behaviour
@@ -23,6 +23,7 @@ A popup is a floating panel that does not steal focus from the app you are typin
 
 | Button | What it does |
 |---|---|
+| Copy file, Download, Open folder | shown when the message has an attachment. Download saves it to `~/Downloads/NtfyBar` (a name that exists gets ` (2)`); Copy file downloads it if needed and puts it on the clipboard: images paste as a picture, other files paste as a file in Finder. Open folder selects the saved file in Finder, or opens `~/Downloads/NtfyBar` if it has not been saved. The server's sign-in goes only to that server, never to external attachment links. |
 | Buttons from the message | `view` actions open a link (shown with ↗), `http` actions send a request (shown with ⇄). Hover to see the target host. |
 | Copy | copies the message |
 | Open | opens the message's click URL (http/https only) |
