@@ -35,3 +35,12 @@ Yes. See [Self-hosted servers](Self-hosted-servers).
 
 **Is it free?**
 Yes, MIT licensed. If it helps you, you can [support it on Ko-fi](https://ko-fi.com/roypadina).
+
+## Can I (or a script, or an AI agent) edit the config files directly?
+
+Yes. Edit `config.json` or `rules.json` in `~/Library/Application Support/NtfyBar/` (Settings › General › Edit Config File… / Edit Rules File…). Since 1.1.1 NtfyBar picks up the change within 2 seconds, no restart. Keep each existing topic's `id`, so its history stays attached. A file that isn't valid JSON is ignored and NtfyBar keeps its current settings until the file is fixed.
+
+## How do I remove a topic?
+
+Settings › Topics › select it › **Remove Topic…** at the bottom of the editor (or the − under the list). Its message history is deleted too.
+
