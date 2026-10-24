@@ -14,7 +14,7 @@ brew install --cask roypadina/tap/ntfybar
 
 ## First launch
 
-NtfyBar is ad-hoc signed, not notarized. macOS may block it the first time. Do one of these:
+NtfyBar releases are self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway). macOS may block it the first time. Do one of these:
 
 - Right-click NtfyBar in `/Applications` and choose **Open**.
 - Or run once:

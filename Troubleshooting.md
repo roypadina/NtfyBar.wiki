@@ -8,7 +8,7 @@
 
 ## macOS blocks the app on first launch
 
-NtfyBar is ad-hoc signed, not notarized. Right-click it in `/Applications` and choose **Open**, or run:
+NtfyBar releases are self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway). Right-click it in `/Applications` and choose **Open**, or run:
 
 ```sh
 xattr -dr com.apple.quarantine "/Applications/NtfyBar.app"
