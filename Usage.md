@@ -31,10 +31,22 @@ The bell shows an unread count. The menu has:
 
 - the connection state
 - your recent messages (click one to open its popup)
+- **Send Clipboard to “…”** and **Publish…** (see below)
 - **Mark All Read**
 - **Pause Notifications**
 - **History…**
 - **Settings…**, **About NtfyBar**, **Support on Ko-fi**, **Quit**
+
+## Publish
+
+NtfyBar can send too, not only receive.
+
+- **Send Clipboard to “…”** sends what you copied to the topic you last sent to: copied files (one message each, up to 20), else a copied picture as `clip.png`, else the text. The first time, it opens **Publish…**.
+- **Publish…** opens a window: topic, title, extra tags, priority, a message and files (**Add…** or drop them from Finder onto the window, not the Message box). The message goes first, then each file as its own message. If a send fails midway, the status says how many went out; sending again repeats those.
+- Text up to 4,000 bytes is a normal message; up to 2,000 bytes it also gets a **Copy** button in the ntfy phone app. Longer text is sent byte-exact as the file `clip.txt`. Files over 100 MB are refused before upload.
+- Every message carries the sender tag `ntfybar-mac` first, then your tags; the title defaults to the Mac's name. Change them under `publish` in `config.json` (`deviceTag`, `title`). Other devices can use that tag to ignore your messages, and NtfyBar ignores its own messages when they come back.
+- A topic your server only lets you read answers "not allowed on this topic".
+- Receiving long text: on a topic set to copy or download, a `clip.txt` or `attachment.txt` (plain text up to 1 MB, which is how long text arrives from NtfyBar or the ntfy phone app) is copied and shown as text, not as a file.
 
 ## History
 
