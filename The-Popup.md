@@ -13,11 +13,12 @@ A popup is a floating panel that does not steal focus from the app you are typin
 
 ## Behaviour
 
-- **Timeout.** A popup closes after its timeout (20 s by default). The countdown pauses while the pointer is over it. A timeout of 0 means it stays until dismissed.
-- **Urgent stays.** Urgent messages stay until you dismiss them (turn off with the topic's popup settings).
+- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed.
 - **Level.** Floating (above your windows) or over full-screen apps.
 - **Position.** Top centre or top right.
-- **Sound.** Optional, by priority.
+- **Sound.** Set in the topic's plan (important messages can have their own); plays with the popup or the notification.
+
+A topic can use a plugin card instead of this popup (Settings › Topics › Popup › Style), for example Alert Card. The card's own parameters decide its timing and look; the sound still comes from the plan.
 
 ## Buttons
 

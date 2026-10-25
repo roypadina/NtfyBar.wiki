@@ -4,7 +4,7 @@
 
 1. Click the bell in the menu bar, then **Settings… › Topics › +**.
 2. Give the topic a label. Pick the server. Enter the topic name, the same one you use in the ntfy phone app or in your scripts. **Random** makes an unguessable one.
-3. Choose what happens when a message arrives (see [Topics and Rules](Topics-and-Rules)).
+3. Set the plan: what you see, how long a popup stays and which sound; switch on **Handle important messages differently** for priority 4 and up (see [Topics and Rules](Topics-and-Rules)).
 4. Press **Save**, then **Send Test Message**.
 
 ![Settings, Topics tab](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/settings-topics.png)
@@ -60,9 +60,11 @@ Retention is set per topic in the topic editor.
 
 **Pause Notifications** for 15 min, 1 h, or until you resume. While paused, NtfyBar still stores messages but shows no notification or popup, plays no sound and runs no commands.
 
-## Quiet hours
+## Quiet hours for sending
 
 In **Settings › General** set a start and end time (HH:MM) and a maximum priority. Quiet hours cap the priority of everything NtfyBar itself publishes (rules and plugins). Ranges can cross midnight.
+
+Only for messages NtfyBar sends — rules, plugins, Publish and test messages. Incoming messages are not affected: use Pause, or give the topic a quieter plan.
 
 ## While your Mac sleeps
 

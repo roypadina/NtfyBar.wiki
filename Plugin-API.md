@@ -4,6 +4,8 @@ Short reference. Full detail: [Authoring](https://github.com/roypadina/NtfyBar-P
 
 A plugin is a folder with `plugin.json` and one JavaScript file. The manifest declares **providers** (conditions and actions) that call global functions in the script.
 
+An action from a package that declares `popup` can also be chosen as a topic's popup style; it is called exactly like a rule action.
+
 ## Functions
 
 ```js

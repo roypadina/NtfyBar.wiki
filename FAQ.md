@@ -28,7 +28,10 @@ No. Plugins cannot use the network, run commands or read your clipboard or files
 Not yet. It is on the roadmap. NtfyBar uses ntfy's JSON stream.
 
 **Are attachments downloaded?**
-No. They are shown as a link.
+Only when you ask: the popup's **Download** / **Copy file** buttons, or the topic's **Also › Download attachments** option (files over 100 MB are skipped).
+
+**Send Test Message shows nothing on my Mac.**
+That is expected. NtfyBar ignores the echo of its own messages (so a rule that publishes can't loop), so the test message shows on your other devices — your phone — but not here. To see how a topic's plan looks on this Mac, send a message from another device or with `curl -H "Priority: 5" -d "test" ntfy.sh/<your topic>`.
 
 **Can I use more than one server?**
 Yes. See [Self-hosted servers](Self-hosted-servers).
