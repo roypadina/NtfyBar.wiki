@@ -44,7 +44,7 @@ Enable it under **Installed**. Local plugins show **Review and Enable…** first
 - **Enabled** toggle per plugin.
 - Per-permission toggles, each with the plugin's reason.
 - Errors are listed under the plugin.
-- **Uninstall** for marketplace installs (this also deletes its stored data). Bundled plugins can only be disabled.
+- **Uninstall** for marketplace installs (asks first; this also deletes its stored data and permissions). Bundled plugins can only be disabled.
 - **Reload Plugins** under Sources, after editing a local plugin or after a plugin was disabled for timeouts.
 - An update that adds a permission asks for consent again.
 

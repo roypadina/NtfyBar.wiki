@@ -45,5 +45,5 @@ Yes. Edit `config.json` or `rules.json` in `~/Library/Application Support/NtfyBa
 
 ## How do I remove a topic?
 
-Settings › Topics › select it › **Remove Topic…** at the bottom of the editor (or the − under the list). Its message history is deleted too.
+Settings › Topics › select it › **Remove Topic…** at the bottom of the editor (or the − under the list). Both ask before removing. Its message history is deleted too.
 

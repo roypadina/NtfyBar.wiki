@@ -25,17 +25,26 @@ curl -H "Title: Disk almost full" -H "Priority: urgent" -H "Tags: warning" -d "9
 
 For headers, priorities (1 to 5, or `min` to `urgent`) and tag emoji, see the [ntfy publishing docs](https://docs.ntfy.sh/publish/).
 
+## Welcome window
+
+The first time NtfyBar opens (and after the 1.5 update) a **Welcome** window shows where the bell is, how to add a topic and the **Open at Login** switch, with a first step that opens **Settings › Topics**. Open it again from **Settings › About › Welcome Guide…**.
+
+Opening NtfyBar again while it runs (from Applications or Raycast) opens Settings. If the bell is hidden by the notch or a full menu bar, that is another way in.
+
 ## The menu
 
 The bell shows an unread count. The menu has:
 
 - the connection state
-- your recent messages (click one to open its popup)
+- your recent messages (click one to open its popup); **Copy Latest Message** and **Open Latest Link** are at the top of the list
 - **Send Clipboard to “…”** and **Publish…** (see below)
 - **Mark All Read**
+- **Dismiss All Popups**
 - **Pause Notifications**
 - **History…**
 - **Settings…**, **About NtfyBar**, **Support on Ko-fi**, **Quit**
+
+History, Publish, About and Welcome open as normal windows: NtfyBar shows in the Dock and Cmd-Tab while one is open and hides again when the last one closes.
 
 ## Publish
 
@@ -58,7 +67,7 @@ Retention is set per topic in the topic editor.
 
 ## Pause
 
-**Pause Notifications** for 15 min, 1 h, or until you resume. While paused, NtfyBar still stores messages but shows no notification or popup, plays no sound and runs no commands.
+**Pause Notifications** for 15 min, 1 h, or until you resume. While paused the bell is crossed out. NtfyBar still stores messages but shows no notification or popup, plays no sound and runs no commands.
 
 ## Quiet hours for sending
 
@@ -70,9 +79,9 @@ Only for messages NtfyBar sends — rules, plugins, Publish and test messages. I
 
 NtfyBar reconnects automatically and asks the server for what you missed. See the [FAQ](FAQ). Missed messages become one summary notification ("N messages while away") instead of a flood. Rules, popups and commands do not run for them unless you turn on **process missed** for the topic.
 
-## Launch at login
+## Open at Login
 
-**Settings › General › Launch at login.**
+**Settings › General › Open at Login** (or the switch in the Welcome window). It shows the real state of the login item. If macOS needs your approval it offers **Allow in Login Items…**, and a copy that is not in Applications is reported instead of registered. NtfyBar does not add itself to your login items on first launch (installs that already have it keep it).
 
 ## Settings tabs
 

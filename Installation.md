@@ -23,7 +23,7 @@ NtfyBar releases are self-signed with a stable identity, so permissions survive 
   xattr -dr com.apple.quarantine "/Applications/NtfyBar.app"
   ```
 
-macOS asks for notification permission on first launch. Allow it. See [Permissions](Permissions).
+macOS asks for notification permission on first launch. Allow it. See [Permissions](Permissions). A **Welcome** window then shows where the bell is, how to add a topic and the **Open at Login** switch (off until you switch it on).
 
 ## Update
 
@@ -39,7 +39,7 @@ See [Building from source](Building-from-source).
 
 ## Uninstall
 
-If you turned on **Launch at login**, switch it off first in **Settings › General**. Then:
+If you turned on **Open at Login**, switch it off first in **Settings › General**. Then:
 
 ```sh
 brew uninstall --cask ntfybar

@@ -21,7 +21,7 @@ More in [Installation](Installation).
 | Page | What is in it |
 |---|---|
 | [Installation](Installation) | Homebrew, first launch, update, uninstall |
-| [Usage](Usage) | Add a topic, send a message, menu, history, pause, quiet hours |
+| [Usage](Usage) | Add a topic, send a message, welcome window, menu, history, pause, quiet hours, open at login |
 | [Topics and Rules](Topics-and-Rules) | Topic settings, commands, rules, built-in conditions and actions |
 | [The Popup](The-Popup) | What a popup shows, buttons, keys, flood guard |
 | [Plugins](Plugins) | Install, enable and manage plugins |
