@@ -4,7 +4,7 @@ NtfyBar is a native macOS menu-bar client for [ntfy](https://ntfy.sh). It subscr
 
 ![An NtfyBar popup](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/popup.png)
 
-- No account, no telemetry, no update checks. Everything stays on your Mac.
+- No account, no telemetry. Everything stays on your Mac; update checks against GitHub run only if you allow them.
 - macOS 14 Sonoma or later, Apple Silicon and Intel.
 - Not an official ntfy app. See the [FAQ](FAQ).
 

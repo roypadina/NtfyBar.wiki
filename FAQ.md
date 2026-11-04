@@ -13,13 +13,13 @@ In `~/Library/Application Support/NtfyBar/`: `config.json` (topics, servers, cre
 No. It is a plaintext SQLite file, protected only by file permissions. Use FileVault for disk encryption.
 
 **Does NtfyBar send anything anywhere?**
-No telemetry, analytics or update checks. It connects only to the servers you configure, and to plugin marketplaces when you press Refresh or Install.
+No telemetry or analytics. It connects only to the servers you configure, to plugin marketplaces when you press Refresh or Install, and to GitHub for update checks only if you allowed them when asked (or press **Check for Updates…**).
 
 **What happens while my Mac sleeps?**
 The stream stops. When the Mac wakes or the network returns, NtfyBar reconnects and asks the server for everything since the last message it saw (`since=`). It can only get what the server still caches (12 hours on ntfy.sh). Missed messages become one summary notification.
 
-**Why is there no auto-update?**
-NtfyBar never contacts anyone you did not configure. Update with `brew upgrade --cask ntfybar`.
+**Does NtfyBar update itself?**
+Since 1.6.0, if you let it. NtfyBar never contacts anyone you did not configure, so it asks once (on its second launch) whether to check for updates automatically; with your yes it checks once a day by downloading the release feed from GitHub, which sends nothing about you. Say no and it stays silent; **Check for Updates…** in the About window checks once, and `brew upgrade --cask ntfybar` still works.
 
 **Can plugins use the network?**
 No. Plugins cannot use the network, run commands or read your clipboard or files. See [Permissions](Permissions).

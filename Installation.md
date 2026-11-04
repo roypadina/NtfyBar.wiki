@@ -27,7 +27,9 @@ macOS asks for notification permission on first launch. Allow it. See [Permissio
 
 ## Update
 
-NtfyBar has no auto-update and never checks for updates. Update with Homebrew:
+NtfyBar 1.6.0 and later ask once whether to check for updates automatically; with your yes they check once a day and ask before installing a new version; tick **Automatically download and install updates** in that prompt to skip the question. Check by hand with **Check for Updates…** in the About window or Settings → About. An update installed this way needs no `xattr` step.
+
+Homebrew works too:
 
 ```sh
 brew upgrade --cask ntfybar
