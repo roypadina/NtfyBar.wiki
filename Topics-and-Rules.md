@@ -73,10 +73,10 @@ Rules for safe commands:
 
 **Settings › Topics › Shortcuts**: click **Record Shortcut**, press the keys (Esc cancels); the x clears it. Both act on the topic's newest message, from any app:
 
-- **Copy latest message** copies its text (the title when the text is empty). The notification says "Copied: <title>", never the text itself. With no message yet it says "No messages yet in <topic>".
+- **Copy latest message** copies its text (the title when the text is empty). The notification says `Copied: <title>`, never the text itself. With no message yet it says `No messages yet in <topic>`.
 - **Run command on latest message** runs your command with `/bin/zsh`, like a [topic command](#commands): the message on stdin and in the `NTFY_*` variables, 60 s limit. If it exits 0 and prints something, the output (trimmed) is copied and the notification shows only its length ("Copied (6 characters)"), since it may be a code. Otherwise it says "No code found", "The command timed out" or the first line of the command's error output. Example: `grep -oE '[0-9]{4,8}' | head -n1` picks a 2FA code out of an SMS.
 
-A combination another topic already uses, or one macOS refuses, shows an error under the row and is not saved. Disabled topics register no shortcuts. In `config.json`:
+A combination another topic already uses is refused when you save. One macOS refuses is saved but stays inactive, with an error under the row. Disabled topics register no shortcuts. In `config.json`:
 
     "copyLatestHotkey": "ctrl+opt+shift+cmd+s",
     "runLatestHotkey": "ctrl+opt+shift+cmd+c",
