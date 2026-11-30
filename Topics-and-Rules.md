@@ -25,6 +25,8 @@
 - run your own shell command
 - also run all this for messages missed while away
 
+**Shortcuts** (since 1.8.0): two global shortcuts per topic, working in any app without Accessibility permission. See [Shortcuts](#shortcuts).
+
 **Rules that also apply** lists the rules that touch the topic, marked **Also** or **Instead**.
 
 Other topic options: label, server, history retention.
@@ -67,6 +69,21 @@ Rules for safe commands:
 - Commands time out after 30 s by default and run one at a time per topic.
 - On timeout NtfyBar stops the shell, not any background processes it started.
 
+## Shortcuts
+
+**Settings › Topics › Shortcuts**: click **Record Shortcut**, press the keys (Esc cancels); the x clears it. Both act on the topic's newest message, from any app:
+
+- **Copy latest message** copies its text (the title when the text is empty). The notification says "Copied: <title>", never the text itself. With no message yet it says "No messages yet in <topic>".
+- **Run command on latest message** runs your command with `/bin/zsh`, like a [topic command](#commands): the message on stdin and in the `NTFY_*` variables, 60 s limit. If it exits 0 and prints something, the output (trimmed) is copied and the notification shows only its length ("Copied (6 characters)"), since it may be a code. Otherwise it says "No code found", "The command timed out" or the first line of the command's error output. Example: `grep -oE '[0-9]{4,8}' | head -n1` picks a 2FA code out of an SMS.
+
+A combination another topic already uses, or one macOS refuses, shows an error under the row and is not saved. Disabled topics register no shortcuts. In `config.json`:
+
+    "copyLatestHotkey": "ctrl+opt+shift+cmd+s",
+    "runLatestHotkey": "ctrl+opt+shift+cmd+c",
+    "runLatestCommand": "grep -oE '[0-9]{4,8}' | head -n1"
+
+Modifiers `ctrl`, `opt`, `shift`, `cmd` (any order, at least one of `ctrl`, `opt` or `cmd`), then one key: `a`–`z`, `0`–`9`, `f1`–`f20` or `space`, by position on a US keyboard. A hand edit applies within 2 seconds.
+
 ## Rules
 
 ![Settings, Rules tab](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/settings-rules.png)
@@ -102,7 +119,7 @@ Regex runs on the first 8 KB of text with a time limit. A pattern that takes too
 | Show notification | posts a macOS notification |
 | Show popup | shows the popup, with optional timeout, level, position and one extra button |
 | Copy to clipboard | copies the message, title, click URL, JSON or a template |
-| Run command | runs a shell command (same rules as above), with timeout and notify-on-failure |
+| Run command | runs a shell command (same rules as above), with timeout and notify-on-failure; can copy and announce what it prints (below) |
 | Open click URL | opens the message's click URL (http/https only) |
 | Open URL | opens a URL built from a template (http/https only) |
 | Publish message | publishes to one of your topics, from templates |
@@ -110,9 +127,19 @@ Regex runs on the first 8 KB of text with a time limit. A pattern that takes too
 | Play sound | plays a system sound (for example Glass, Basso, Ping) |
 | Skip the topic's plan | don't run the topic's plan for this message (same as Instead with no actions) |
 
+**Run command output** (since 1.8.0). All optional; without them the command just runs. Output counts when the command exits 0 and prints something (trimmed).
+
+| Setting (`rules.json` param) | Does |
+|---|---|
+| Copy what it prints (`copyOutput`) | puts the output on the clipboard |
+| Printed something: title / text (`outputTitle`, `outputBody`) | a notification; `{output}` is the output |
+| Printed nothing or failed: title / text (`emptyTitle`, `emptyBody`) | a notification instead when it exits non-zero, times out or prints nothing; both empty = silent |
+
+Example: an SMS topic, condition *Message matches regex* `\d{4,8}`, **Instead**, Run command `~/Scripts/sms-code` (prints the code, exits 1 when there is none) with **Notify on failure** off, Copy what it prints on, title `Code {output} copied`, text `{message}`, and `{title}` / `{message}` for printed nothing. A code is copied and announced in one notification; otherwise the SMS still shows. The full JSON is in the [README](https://github.com/roypadina/NtfyBar#rules-and-plugins).
+
 ### Templates
 
-Template fields accept `{title}`, `{message}`, `{priority}`, `{tags}`, `{click}`, `{topicLabel}`, `{id}` and `{time}`. In URL templates the values are URL-encoded.
+Template fields accept `{title}`, `{message}`, `{priority}`, `{tags}`, `{click}`, `{topicLabel}`, `{id}` and `{time}`, plus `{output}` in Run command's output notifications. Placeholders are filled in once, so a message that contains `{output}` stays as it is. In URL templates the values are URL-encoded.
 
 Example: an **Open URL** action with `https://example.com/search?q={title}`.
 

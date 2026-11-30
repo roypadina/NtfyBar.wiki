@@ -46,6 +46,10 @@ The bell shows an unread count. The menu has:
 
 History, Publish, About and Welcome open as normal windows: NtfyBar shows in the Dock and Cmd-Tab while one is open and hides again when the last one closes.
 
+## Shortcuts
+
+Each topic can have two global shortcuts: **Copy latest message** and **Run command on latest message** (copies what your command prints, e.g. a 2FA code). Set them in **Settings › Topics › Shortcuts**; no Accessibility permission needed. See [Topics and Rules › Shortcuts](Topics-and-Rules#shortcuts).
+
 ## Publish
 
 NtfyBar can send too, not only receive.

@@ -9,7 +9,7 @@
 
 Turn notifications on or off later in **System Settings › Notifications › NtfyBar**. **Settings › General** shows the current state and has an **Open System Settings** button.
 
-NtfyBar needs **no Accessibility**, Full Disk Access or other special access.
+NtfyBar needs **no Accessibility**, Full Disk Access or other special access. Global shortcuts (**Settings › Topics › Shortcuts**) work without it too.
 
 Notifications only work from the packaged app in `/Applications`. A `swift run` build has no bundle identifier and cannot notify. See [Troubleshooting](Troubleshooting).
 
