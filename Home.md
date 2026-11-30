@@ -39,4 +39,4 @@ Plugin authors: see the [NtfyBar Plugins wiki](https://github.com/roypadina/Ntfy
 
 NtfyBar is free and open source. If it saves you time, a coffee on [Ko-fi](https://ko-fi.com/roypadina) keeps the next one coming. ☕
 
-Once in a while, NtfyBar asks too: a small receipt card a few seconds after you handle a notification, only after it has delivered more than 100 notifications, and at most 3 times a year. "Ask me in 2 weeks" snoozes it, and "Nope, don't ask again" keeps it away until the next major version. It never shows after a high-priority or urgent message or over another NtfyBar popup, and never takes keyboard focus.
+Once in a while, NtfyBar asks too: a small receipt card a few seconds after you handle a notification, only after it has delivered more than 100 notifications, and at most 3 times a year. "Ask me in 2 weeks" snoozes it, and "Nope, don't ask again" keeps it away until the next major version. It never shows after a high-priority or urgent message, over another NtfyBar popup or while you type, hold a mouse button or have a menu open, and never takes keyboard focus.
