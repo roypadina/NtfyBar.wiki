@@ -25,7 +25,7 @@
 - run your own shell command
 - also run all this for messages missed while away
 
-**Shortcuts** (since 1.8.0): two global shortcuts per topic, working in any app without Accessibility permission. See [Shortcuts](#shortcuts).
+**Shortcuts** (since 1.8.0; the third since 1.9.0): three global shortcuts per topic, working in any app without Accessibility permission. See [Shortcuts](#shortcuts).
 
 **Rules that also apply** lists the rules that touch the topic, marked **Also** or **Instead**.
 
@@ -71,15 +71,17 @@ Rules for safe commands:
 
 ## Shortcuts
 
-**Settings › Topics › Shortcuts**: click **Record Shortcut**, press the keys (Esc cancels); the x clears it. Both act on the topic's newest message, from any app:
+**Settings › Topics › Shortcuts**: click **Record Shortcut**, press the keys (Esc cancels); the x clears it. They work from any app:
 
 - **Copy latest message** copies its text (the title when the text is empty). The notification says `Copied: <title>`, never the text itself. With no message yet it says `No messages yet in <topic>`.
 - **Run command on latest message** runs your command with `/bin/zsh`, like a [topic command](#commands): the message on stdin and in the `NTFY_*` variables, 60 s limit. If it exits 0 and prints something, the output (trimmed) is copied and the notification shows only its length ("Copied (6 characters)"), since it may be a code. Otherwise it says "No code found", "The command timed out" or the first line of the command's error output. Example: `grep -oE '[0-9]{4,8}' | head -n1` picks a 2FA code out of an SMS.
+- **Send clipboard to this topic** (since 1.9.0) publishes your clipboard to the topic: copied files (one message each, up to 20), else a copied picture as `clip.png`, else the text. A notification says `Sent to “<topic>”` or why it couldn't send. See [Usage › Publish](Usage#publish).
 
-A combination another topic already uses is refused when you save. One macOS refuses is saved but stays inactive, with an error under the row. Disabled topics register no shortcuts. In `config.json`:
+A combination another topic (or another shortcut of the same topic) already uses shows an error under the row as soon as you record it, and is refused when you save. One macOS refuses is saved but stays inactive, with an error under the row. Disabled topics register no shortcuts. In `config.json`:
 
     "copyLatestHotkey": "ctrl+opt+shift+cmd+s",
     "runLatestHotkey": "ctrl+opt+shift+cmd+c",
+    "sendClipboardHotkey": "ctrl+opt+shift+cmd+v",
     "runLatestCommand": "grep -oE '[0-9]{4,8}' | head -n1"
 
 Modifiers `ctrl`, `opt`, `shift`, `cmd` (any order, at least one of `ctrl`, `opt` or `cmd`), then one key: `a`–`z`, `0`–`9`, `f1`–`f20` or `space`, by position on a US keyboard. A hand edit applies within 2 seconds.

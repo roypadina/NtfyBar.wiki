@@ -37,7 +37,7 @@ The bell shows an unread count. The menu has:
 
 - the connection state
 - your recent messages (click one to open its popup); **Copy Latest Message** and **Open Latest Link** are at the top of the list
-- **Send Clipboard to “…”** and **Publish…** (see below)
+- **Publish…** (see below)
 - **Mark All Read**
 - **Dismiss All Popups**
 - **Pause Notifications**
@@ -48,13 +48,13 @@ History, Publish, About and Welcome open as normal windows: NtfyBar shows in the
 
 ## Shortcuts
 
-Each topic can have two global shortcuts: **Copy latest message** and **Run command on latest message** (copies what your command prints, e.g. a 2FA code). Set them in **Settings › Topics › Shortcuts**; no Accessibility permission needed. See [Topics and Rules › Shortcuts](Topics-and-Rules#shortcuts).
+Each topic can have three global shortcuts: **Copy latest message**, **Run command on latest message** (copies what your command prints, e.g. a 2FA code) and **Send clipboard to this topic**. Set them in **Settings › Topics › Shortcuts**; no Accessibility permission needed. See [Topics and Rules › Shortcuts](Topics-and-Rules#shortcuts).
 
 ## Publish
 
 NtfyBar can send too, not only receive.
 
-- **Send Clipboard to “…”** sends what you copied to the topic you last sent to: copied files (one message each, up to 20), else a copied picture as `clip.png`, else the text. The first time, it opens **Publish…**.
+- **Send clipboard to this topic** (a per-topic [shortcut](#shortcuts), since 1.9.0; it replaces the menu's Send Clipboard item) sends what you copied: copied files (one message each, up to 20), else a copied picture as `clip.png`, else the text.
 - **Publish…** opens a window: topic, title, extra tags, priority, a message and files (**Add…** or drop them from Finder onto the window, not the Message box). The message goes first, then each file as its own message. If a send fails midway, the status says how many went out; sending again repeats those.
 - Text up to 4,000 bytes is a normal message; up to 2,000 bytes it also gets a **Copy** button in the ntfy phone app. Longer text is sent byte-exact as the file `clip.txt`. Files over 100 MB are refused before upload.
 - Every message carries the sender tag `ntfybar-mac` first, then your tags; the title defaults to the Mac's name. Change them under `publish` in `config.json` (`deviceTag`, `title`). Other devices can use that tag to ignore your messages, and NtfyBar ignores its own messages when they come back.
