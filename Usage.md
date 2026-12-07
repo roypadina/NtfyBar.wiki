@@ -48,7 +48,7 @@ The bell shows an unread count. The menu has:
 - **Dismiss All Popups**
 - **Pause Notifications**
 - **History…**
-- **Settings…**, **About NtfyBar**, **Support on Ko-fi**, **Quit**
+- **Settings…**, **About NtfyBar**, **NtfyBar Guide**, **What's New in NtfyBar** (once a release has What's New pages), **Support on Ko-fi**, **Quit**
 
 History, Publish, About and Welcome open as normal windows: NtfyBar shows in the Dock and Cmd-Tab while one is open and hides again when the last one closes.
 
