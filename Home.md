@@ -23,7 +23,7 @@ More in [Installation](Installation).
 | [Installation](Installation) | Homebrew, first launch, update, uninstall |
 | [Usage](Usage) | Add a topic, send a message, welcome window, menu, history, pause, quiet hours, open at login |
 | [Topics and Rules](Topics-and-Rules) | Topic settings, commands, global shortcuts, rules, built-in conditions and actions |
-| [The Popup](The-Popup) | What a popup shows, buttons, keys, flood guard |
+| [The Popup](The-Popup) | What a popup shows, styles, buttons, flood guard |
 | [Plugins](Plugins) | Install, enable and manage plugins |
 | [Plugin API](Plugin-API) | Short reference for plugin authors |
 | [Permissions](Permissions) | macOS permissions and plugin permissions |

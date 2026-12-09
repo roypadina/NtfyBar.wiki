@@ -11,9 +11,27 @@ A popup is a floating panel that does not steal focus from the app you are typin
 - an attachment line (name and size)
 - buttons
 
+## Styles
+
+**Settings › General › Popup style** picks a style for each priority. **Preview** shows a sample popup in that style;
+its buttons only close it. **Restore Defaults** brings back the default.
+
+| Style | Looks like | Default for |
+|---|---|---|
+| **Thread** | one panel of chat bubbles for every topic, grouped by topic, newest first; × dismisses them all; a long Thread scrolls | min, low and default |
+| **Hairline** | a flat card, always open | high and urgent |
+| **Capsule** | a one-line pill with the filled button and **…**; opens when you point at or click it | — |
+| **Island** | a dark tab under the menu bar with the title; opens when you point at or click it | — |
+
+Popups without a priority, like a plugin's or the flood notice, follow their colour: warning counts as High,
+critical as Urgent. Every style shows the priority as an icon and a word, never by colour alone, and honours
+Increase Contrast, Reduce Transparency and Reduce Motion. VoiceOver announces each new popup.
+
+![The Thread: two topics in one panel](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/thread.png)
+
 ## Behaviour
 
-- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed.
+- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed. The Thread starts its countdown again with each new message.
 - **Level.** Floating (above your windows) or over full-screen apps.
 - **Position.** Top centre or top right.
 - **Sound.** Set in the topic's plan (important messages can have their own); plays with the popup or the notification.
@@ -32,20 +50,13 @@ A topic can use a plugin card instead of this popup (Settings › Topics › Pop
 | Rule button | the one optional extra button from a **Show popup** rule action |
 | Plugin buttons | up to three, from a plugin popup |
 
-Buttons that come from the message are written by the sender. They are never the default button. ntfy's Android `broadcast` actions do not apply on a Mac and are hidden. If there are too many buttons, extra ones go into an **Other actions** menu.
+Buttons that come from the message are written by the sender. They never get the filled button. ntfy's Android `broadcast` actions do not apply on a Mac and are hidden. If there are too many buttons, extra ones go into a **More** menu.
 
 Pressing a link button or Open marks the message read. A failed `http` button shows "Failed ✗".
 
-## Keys
+## No keyboard shortcuts
 
-Keys work once you click into the popup.
-
-| Key | Does |
-|---|---|
-| Return | the highlighted button: Open if the message has a click URL, otherwise Dismiss |
-| 1 to 3 | the first buttons |
-| ⌘C | copy the message |
-| Esc | dismiss |
+Since 1.11.0 popups have no keyboard shortcuts: use their buttons, or **Dismiss All Popups** in the bell's menu.
 
 ## Flood guard
 
