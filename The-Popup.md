@@ -31,9 +31,10 @@ Increase Contrast, Reduce Transparency and Reduce Motion. VoiceOver announces ea
 
 ## Behaviour
 
-- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed. The Thread starts its countdown again with each new message.
+- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed. The Thread starts its countdown again with each new message and uses the longest timeout of its messages; one message set to Stays keeps the whole Thread.
 - **Level.** Floating (above your windows) or over full-screen apps.
 - **Position.** Top centre or top right.
+- **Stack.** A popup that opens when you point at it pushes the ones below it down. When the stack fills the screen, further popups wait until there is room.
 - **Sound.** Set in the topic's plan (important messages can have their own); plays with the popup or the notification.
 
 A topic can use a plugin card instead of this popup (Settings › Topics › Popup › Style), for example Alert Card. The card's own parameters decide its timing and look; the sound still comes from the plan.
