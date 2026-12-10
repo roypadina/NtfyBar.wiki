@@ -2,7 +2,7 @@
 
 ![An NtfyBar popup](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/popup.png)
 
-A popup is a floating panel that does not steal focus from the app you are typing in. Popups stack neatly. A popup shows:
+A popup is a floating panel that does not steal focus from the app you are typing in. Several at once arrive as one group. A popup shows:
 
 - the topic label and time
 - the priority as a colour, an icon and a word
@@ -29,12 +29,27 @@ Increase Contrast, Reduce Transparency and Reduce Motion. VoiceOver announces ea
 
 ![The Thread: two topics in one panel](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/thread.png)
 
+## Several popups at once: one group
+
+A single popup shows in its own style. When several popups would be on screen together, they
+arrive as **one group**: one panel with a header ("4 messages · 1 urgent"), one row per message, newest
+first, at most five rows plus **+N more** (opens History). Thread messages sit below the rows as bubbles.
+
+- **Click a row** to open its message and buttons; clicking another row closes the one you opened. Urgent rows
+  start open and close only when you click them. A closed row keeps its main button and **…** for the rest.
+- **Messages in a group** (Settings › General › Popup style): **Click to expand** (default) or **Always expanded**.
+- Pointing at the group never changes its size. It keeps its place and only grows or shrinks downward, so popups
+  never move each other.
+- **×** dismisses every message in the group, the ones behind **+N more** too.
+
+![A group of four messages](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/group.png)
+
 ## Behaviour
 
-- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed. The Thread starts its countdown again with each new message and uses the longest timeout of its messages; one message set to Stays keeps the whole Thread.
+- **Timeout.** Set in the topic's plan (Close the popup after; important messages can have their own): Stays, 5 s … 5 min. The countdown pauses while the pointer is over it. *Stays* means it stays until dismissed. In a group each row has its own countdown. The Thread starts its countdown again with each new message and uses the longest timeout of its messages; one message set to Stays keeps the whole Thread.
 - **Level.** Floating (above your windows) or over full-screen apps.
 - **Position.** Top centre or top right.
-- **Stack.** A popup that opens when you point at it pushes the ones below it down. When the stack fills the screen, further popups wait until there is room.
+- **Group.** One panel for every topic, placed by the first popup's position; a second popup joins it (see above). A tall group scrolls under its header.
 - **Sound.** Set in the topic's plan (important messages can have their own); plays with the popup or the notification.
 
 A topic can use a plugin card instead of this popup (Settings › Topics › Popup › Style), for example Alert Card. The card's own parameters decide its timing and look; the sound still comes from the plan.
