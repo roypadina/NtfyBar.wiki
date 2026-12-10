@@ -35,7 +35,7 @@ Opening NtfyBar again while it runs (from Applications or Raycast) opens Setting
 
 **NtfyBar Guide** in the bell's menu (also in **About** and **Settings › General**) opens a short paged tour: the menu, topics, a topic's plan, popups, shortcuts, rules and plugins, and History. It opens by itself once on a fresh install, after the Welcome window. **Skip**, **Esc** or the close button ends it on any page.
 
-After an update that brings new features, a short **What's New** window shows them once. A launch at login opens nothing; instead the bell's menu marks **What's New in NtfyBar** as New until you open it. Turn this off with **Settings › General › Show What's New after updates**.
+After an update that brings new features, a short **What's New** window shows them once. A launch at login opens nothing; instead the bell's menu marks **What's New in NtfyBar** as New until you open it.
 
 ## The menu
 
