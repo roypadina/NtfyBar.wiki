@@ -87,7 +87,7 @@ Only for messages NtfyBar sends — rules, plugins, Publish and test messages. I
 
 ## While your Mac sleeps
 
-NtfyBar reconnects automatically and asks the server for what you missed. See the [FAQ](FAQ). Missed messages become one summary notification ("N messages while away") instead of a flood. Rules, popups and commands do not run for them unless you turn on **process missed** for the topic.
+NtfyBar reconnects automatically and asks the server for what you missed. See the [FAQ](FAQ). Messages from the last 5 minutes are handled as usual (copied, rules and commands run, popup shown). Older ones become one summary notification ("N messages while away") instead of a flood; rules, popups and commands do not run for them unless you turn on **process missed** for the topic. A message NtfyBar already received once (for example one you cleared from History), and messages a topic received before you added it or switched it on, are summed up too, never handled as live, unless the topic processes missed messages.
 
 ## Open at Login
 

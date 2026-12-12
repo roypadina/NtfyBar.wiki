@@ -16,11 +16,11 @@ xattr -dr com.apple.quarantine "/Applications/NtfyBar.app"
 
 ## "Sign-in failed"
 
-The server answered 401 or 403. NtfyBar stops reconnecting until you change something in **Settings › Servers**. Check the username and password or token, and that the account may read the topic. Save, and it connects again.
+The server answered 401 or 403. NtfyBar stops reconnecting, then tries again when the Mac wakes or the network changes, at most 5 times in 10 minutes, so a wrong password is far less likely to get your Mac blocked by the server. Check the username and password or token, and that the account may read the topic. Change it in **Settings › Servers** and save, and it connects again at once.
 
 ## "Server redirects"
 
-The server answered with a redirect. NtfyBar does not follow it and stops until you edit the server. Enter the final https URL in **Settings › Servers**.
+The server answered with a redirect. NtfyBar never follows it. It stops, then tries the same URL again when the Mac wakes or the network changes (at most 5 times in 10 minutes). Enter the final https URL in **Settings › Servers**.
 
 ## A self-hosted http server does not connect
 
@@ -38,7 +38,7 @@ A plugin call may run for 1 second. After three timeouts the plugin is disabled.
 
 ## I missed messages while the Mac slept
 
-NtfyBar fetches them after waking, up to the server's cache window (12 hours on ntfy.sh). They arrive as one "N messages while away" notification. See the [FAQ](FAQ).
+NtfyBar fetches them after waking, up to the server's cache window (12 hours on ntfy.sh). Those from the last 5 minutes are handled as usual; older ones arrive as one "N messages while away" notification. See the [FAQ](FAQ).
 
 ## Read the logs
 

@@ -13,10 +13,10 @@ In `~/Library/Application Support/NtfyBar/`: `config.json` (topics, servers, cre
 No. It is a plaintext SQLite file, protected only by file permissions. Use FileVault for disk encryption.
 
 **Does NtfyBar send anything anywhere?**
-Only what is listed here. It connects to the servers you configure, to plugin marketplaces when you press Refresh or Install, and to GitHub for update checks only if you allowed them when asked (or press **Check for Updates…**). Release builds also send one anonymous usage report a day (app and macOS version, which features are on, counts such as notifications shown; never topics, servers, messages or rules) and the bug reports and feature requests you send. Turn the usage report off in Settings › General › Usage Data. Details: [Privacy in the README](https://github.com/roypadina/NtfyBar#privacy).
+Only what is listed here. It connects to the servers you configure, to plugin marketplaces when you press Refresh or Install, and to GitHub for update checks only if you allowed them when asked (or press **Check for Updates…**). Release builds also send one anonymous usage report a day (app and macOS version, which features are on, counts such as notifications shown, which of my other apps are installed; never topics, servers, messages or rules) and the bug reports and feature requests you send. Turn the usage report off in Settings › General › Usage Data. Details: [Privacy in the README](https://github.com/roypadina/NtfyBar#privacy).
 
 **What happens while my Mac sleeps?**
-The stream stops. When the Mac wakes or the network returns, NtfyBar reconnects and asks the server for everything since the last message it saw (`since=`). It can only get what the server still caches (12 hours on ntfy.sh). Missed messages become one summary notification.
+The stream stops. When the Mac wakes or the network returns, NtfyBar reconnects and asks the server for everything since the last message it saw (`since=`). It can only get what the server still caches (12 hours on ntfy.sh). Messages from the last 5 minutes are handled as usual; older ones become one summary notification.
 
 **Does NtfyBar update itself?**
 Since 1.6.0, if you let it. NtfyBar asks once (on its second launch) whether to check for updates automatically; with your yes it checks once a day by downloading the release feed from GitHub, which sends nothing about you. Say no and it stays silent; **Check for Updates…** in the About window checks once, and `brew upgrade --cask ntfybar` still works.
