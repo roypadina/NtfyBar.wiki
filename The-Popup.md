@@ -37,12 +37,12 @@ first, at most five rows plus **+N more** (opens History). Thread messages sit b
 
 - **Click a row** to open its message and buttons; clicking another row closes the one you opened. Urgent rows
   start open and close only when you click them. A closed row keeps its main button and **…** for the rest.
+- **Dismiss All** in the header dismisses every message (also the rows under **+N more**); every row has its own ✕ that dismisses just that message without opening it, and dismissing the last row closes the group.
 - **Messages in a group** (Settings › General › Popup style): **Click to expand** (default) or **Always expanded**.
 - Pointing at the group never changes its size. It keeps its place and only grows or shrinks downward, so popups
   never move each other.
-- **×** dismisses every message in the group, the ones behind **+N more** too.
 
-![A group of four messages](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/group.png)
+![A group of three messages with Dismiss All in the header and a ✕ on every row](https://raw.githubusercontent.com/roypadina/NtfyBar/main/docs/screenshots/group.png)
 
 ## Behaviour
 
